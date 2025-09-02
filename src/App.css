@@ -5,7 +5,7 @@
 }
 
 .container {
-  background-color: #d7c5ee;
+  background-color: #03ff10;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -25,7 +25,7 @@ input {
 }
 
 .btn-add {
-  background-color: rgb(247, 120, 179);
+  background-color: rgb(2, 160, 86);
   color: #fff;
   border: none;
   border-radius: 0 5px 5px 0;
@@ -34,15 +34,15 @@ input {
 }
 
 .btn-delete {
-  background-color: rgb(255, 98, 98);
-  color: #6b3a58;
+  background-color: rgb(255, 0, 0);
+  color: #ffffff;
   border: none;
   border-radius: 5px;
   padding: 5px 20px;
 }
 .btn-edit {
-  background-color: rgb(27, 50, 177);
-  color: #fff;
+  background-color: rgb(199, 19, 139);
+  color: #ffffff;
   border: none;
   border-radius: 5px;
   padding: 5px 20px;
@@ -50,7 +50,7 @@ input {
 }
 
 li {
-  background-color: #fff;
+  background-color: #4bdbff;
   display: flex;
   justify-content: space-between;
   align-items: center;
